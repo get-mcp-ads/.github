@@ -6,11 +6,26 @@
 
 Analyze performance. Review creatives. Export reports. Prepare campaigns.
 
-[Website](https://www.getmcpads.com) · [Watch the film](https://www.getmcpads.com/home/film/get-mcp-ads-brand-film-1080p.mp4) · [Documentation](https://www.getmcpads.com/docs) · [Explore the sources](https://www.getmcpads.com/tools)
+[Website](https://www.getmcpads.com) · [Open-source engine](https://github.com/get-mcp-ads/engine) · [Watch the film](https://www.getmcpads.com/home/film/get-mcp-ads-brand-film-1080p.mp4) · [Documentation](https://www.getmcpads.com/docs) · [Explore the sources](https://www.getmcpads.com/tools)
 
 [![Watch getmcpads: every ad account in one conversation with your AI assistant](https://www.getmcpads.com/home/film/brand-film-poster-promise.webp)](https://www.getmcpads.com/home/film/get-mcp-ads-brand-film-1080p.mp4)
 
 </div>
+
+## The open-source engine
+
+<a href="https://github.com/get-mcp-ads/engine">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/get-mcp-ads/engine/main/.github/assets/banner-dark.png">
+    <img alt="Get MCP Ads Engine: your ad accounts, in your AI assistant" src="https://raw.githubusercontent.com/get-mcp-ads/engine/main/.github/assets/banner-light.png" width="100%">
+  </picture>
+</a>
+
+[**get-mcp-ads/engine**](https://github.com/get-mcp-ads/engine) is the full Get MCP Ads engine, open source under AGPL-3.0. One MCP server for 17 platforms, with **824 platform tools and 121 workflow tools**: campaign launcher, media plans, creative galleries and reviews, Google Sheets exports, alerts, client memory, teams and one workspace per client. No feature is held back for the cloud.
+
+Run it on your own infrastructure with your Postgres database, your Cloudflare Workers and your own platform apps, or let [Get MCP Ads Cloud](https://www.getmcpads.com) run it for you.
+
+[**View the repository**](https://github.com/get-mcp-ads/engine) · [Self-host it](https://github.com/get-mcp-ads/engine#quick-start) · [Cloud or self-hosted](https://github.com/get-mcp-ads/engine#cloud-or-self-hosted)
 
 ## One hosted connection for your advertising work
 
@@ -35,7 +50,7 @@ Capabilities vary by source, account permissions, plan and AI client. See the [s
 
 ## Fifteen standalone open-source MCP servers
 
-Prefer to run a server with your own credentials?
+Prefer a single-platform server you run locally with your own credentials?
 
 <!-- servers:start -->
 Our Apache 2.0 packages expose **697 tools: 378 reads and 319 optional writes** across 15 standalone catalogs.
@@ -96,4 +111,4 @@ The tool totals above apply to the standalone catalogs, not the hosted product.
 
 Questions or feedback? Open an issue in the relevant repository or contact [hello@getmcpads.com](mailto:hello@getmcpads.com).
 
-The standalone repositories are licensed under Apache 2.0. Platform names and trademarks belong to their respective owners. These are independent clients of public APIs and are not affiliated with or endorsed by those platforms.
+The engine is licensed under AGPL-3.0 and the standalone servers under Apache 2.0. Platform names and trademarks belong to their respective owners. These are independent clients of public APIs and are not affiliated with or endorsed by those platforms.
