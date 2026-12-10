@@ -58,7 +58,7 @@ Our Apache 2.0 packages expose **812 tools: 411 reads and 401 optional writes** 
 | Server | Read tools | Write tools | Latest release | Package |
 | --- | ---: | ---: | --- | --- |
 | [Meta Ads](https://github.com/get-mcp-ads/meta-ads-mcp-server) | 60 | 56 | [v2.2.0](https://github.com/get-mcp-ads/meta-ads-mcp-server/releases/tag/v2.2.0) · December 10, 2026 | [npm](https://www.npmjs.com/package/@getmcpads/meta-ads-mcp-server) |
-| [Google Ads](https://github.com/get-mcp-ads/google-ads-mcp-server) | 36 | 22 | [v2.1.2](https://github.com/get-mcp-ads/google-ads-mcp-server/releases/tag/v2.1.2) · November 8, 2026 | [npm](https://www.npmjs.com/package/@getmcpads/google-ads-mcp-server) |
+| [Google Ads](https://github.com/get-mcp-ads/google-ads-mcp-server) | 36 | 22 | [v2.2.0](https://github.com/get-mcp-ads/google-ads-mcp-server/releases/tag/v2.2.0) · December 10, 2026 | [npm](https://www.npmjs.com/package/@getmcpads/google-ads-mcp-server) |
 | [TikTok Ads](https://github.com/get-mcp-ads/tiktok-ads-mcp-server) | 39 | 43 | [v2.2.0](https://github.com/get-mcp-ads/tiktok-ads-mcp-server/releases/tag/v2.2.0) · December 10, 2026 | [npm](https://www.npmjs.com/package/@getmcpads/tiktok-ads-mcp-server) |
 | [Pinterest Ads](https://github.com/get-mcp-ads/pinterest-ads-mcp-server) | 30 | 34 | [v2.2.0](https://github.com/get-mcp-ads/pinterest-ads-mcp-server/releases/tag/v2.2.0) · December 10, 2026 | [npm](https://www.npmjs.com/package/@getmcpads/pinterest-ads-mcp-server) |
 | [X Ads](https://github.com/get-mcp-ads/x-ads-mcp-server) | 30 | 26 | [v1.2.0](https://github.com/get-mcp-ads/x-ads-mcp-server/releases/tag/v1.2.0) · December 10, 2026 | [npm](https://www.npmjs.com/package/@getmcpads/x-ads-mcp-server) |
@@ -91,6 +91,7 @@ Every release of every server, newest first. This page refreshes itself from the
 <!-- releases:start -->
 | Date | Server | Release |
 | --- | --- | --- |
+| December 10, 2026 | [Google Ads](https://github.com/get-mcp-ads/google-ads-mcp-server) | [v2.2.0: Ad previews, bidding and audience writes](https://github.com/get-mcp-ads/google-ads-mcp-server/releases/tag/v2.2.0) |
 | December 10, 2026 | [Adjust](https://github.com/get-mcp-ads/adjust-mcp-server) | [v1.0.3: Active user metrics](https://github.com/get-mcp-ads/adjust-mcp-server/releases/tag/v1.0.3) |
 | December 10, 2026 | [ChatGPT Ads](https://github.com/get-mcp-ads/chatgpt-ads-mcp-server) | [v1.1.0: Reach, cost targets, audiences and status tools](https://github.com/get-mcp-ads/chatgpt-ads-mcp-server/releases/tag/v1.1.0) |
 | December 10, 2026 | [Amazon Ads](https://github.com/get-mcp-ads/amazon-ads-mcp-server) | [v1.1.0: KENP reporting and clearer refusals](https://github.com/get-mcp-ads/amazon-ads-mcp-server/releases/tag/v1.1.0) |
@@ -102,7 +103,6 @@ Every release of every server, newest first. This page refreshes itself from the
 | December 10, 2026 | [Pinterest Ads](https://github.com/get-mcp-ads/pinterest-ads-mcp-server) | [v2.2.0: Keywords, audiences, ad previews and long reports](https://github.com/get-mcp-ads/pinterest-ads-mcp-server/releases/tag/v2.2.0) |
 | December 10, 2026 | [Google Analytics 4](https://github.com/get-mcp-ads/google-analytics-mcp-server) | [v2.1.3: Access token renewal](https://github.com/get-mcp-ads/google-analytics-mcp-server/releases/tag/v2.1.3) |
 | December 10, 2026 | [Google Search Console](https://github.com/get-mcp-ads/google-search-console-mcp-server) | [v2.2.0: Generative AI performance scope](https://github.com/get-mcp-ads/google-search-console-mcp-server/releases/tag/v2.2.0) |
-| December 10, 2026 | [TikTok Ads](https://github.com/get-mcp-ads/tiktok-ads-mcp-server) | [v2.2.0: Smart+ migration, audiences, pixels and faster reports](https://github.com/get-mcp-ads/tiktok-ads-mcp-server/releases/tag/v2.2.0) |
 <!-- releases:end -->
 
 The tool totals above apply to the standalone catalogs, not the hosted product.
